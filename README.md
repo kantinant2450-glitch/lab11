@@ -1,2 +1,2 @@
-# NAME: Kantinan Tangtong
-# STUDENT ID: 690610669
+# NAME:กันตินันท์ ทั่งทอง
+# STUDENT ID:690610669
